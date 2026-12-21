@@ -4,7 +4,7 @@ import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 import java.awt.*;
 import java.sql.Connection;
-import java.sql.PreparedStatement;
+import java.sql.PreparedStatement; // parameter binding을 사용하기 위해 필요
 import java.sql.ResultSet;
 import java.sql.SQLException;
 
